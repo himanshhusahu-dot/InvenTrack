@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InvenTrack</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head><body>
+<aside><button id="toggle" aria-label="Collapse menu">☰</button><b class="logo">📦<span>InvenTrack</span></b>
+<nav></nav></aside>
+<main><header><div><h1 id="title"></h1><p>Welcome back. Here is your inventory today.</p></div><button class="sell big" data-act="sell">🛒 Sell product</button></header>
+<div id="view"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div></main>
+<dialog id="modal"></dialog><div id="toasts" aria-live="polite"></div>
+<button id="help">? Help</button>
+<div id="support"><h3>Need Help?</h3><p>For any information, queries, or development-related assistance, feel free to contact me.</p>
+<p>Email: <a href="mailto:himanshhusahu@gmail.com">himanshhusahu@gmail.com</a></p>
+<p>Have feedback or an idea? <a href="mailto:himanshhusahu@gmail.com?subject=InvenTrack%20feedback">Send feedback</a></p></div>
+<script src="{{ url_for('static', filename='app.js') }}"></script></body></html>

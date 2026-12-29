@@ -1,0 +1,6 @@
+flask
+psycopg
+pandas
+python-dotenv
+psycopg[binary]
+gunicorn
